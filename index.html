@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Пейнтбол на танках во Владивостоке</title>
+<meta name="description" content="Новогодний пейнтбол на мини-танках: можно приехать одному, вдвоём или компанией. 1–10 января, 7 900 ₽ за час с человека.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Строение и настроение – как у tankidrive.ru, цвета и детали свои: ночное море, лёд, сигнальный красный */
+:root{--bg:#06141e;--panel:#0a202dcc;--line:#43d9e640;--ice:#43d9e6;--red:#e0291f;--hot:#ff5a4d;--txt:#edf6f8;--mute:#a9c1ca;--pad:clamp(16px,3.4vw,48px);--h:Oswald,"Arial Narrow",sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:110px;background:var(--bg)}
+body{margin:0;color:var(--txt);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .02' numOctaves='5' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .62 0 0 0 0 .72 0 0 0 .8 -.3'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E") 0 0/900px 900px,radial-gradient(90vw 700px at 85% 1500px,#0d3a4c88,#0000),radial-gradient(90vw 900px at 0 3200px,#0e3f5088,#0000),var(--bg)}
+h1,h2,h3,p,figure,blockquote{margin:0}
+h1,h2,h3{font-family:var(--h);text-transform:uppercase;font-weight:700;line-height:1.08}
+h2{font-size:clamp(38px,5vw,72px)}h3{font-size:21px;font-weight:600;letter-spacing:.3px}
+em{font-style:normal;color:var(--ice)}.r{color:var(--hot)}
+img{display:block;width:100%;height:auto}a{color:inherit}
+:focus-visible{outline:3px solid #ffd35a;outline-offset:3px}[hidden]{display:none!important}
+.i{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.w{max-width:1440px;margin:auto;padding:clamp(44px,5.5vw,84px) var(--pad)}
+.hd{display:flex;flex-wrap:wrap;align-items:center;gap:18px 40px;margin-bottom:34px}.hd p{max-width:27em;color:#d5e4e9;font-size:17px}.hd .btn{margin-left:auto}
+
+.btn,button.go{position:relative;display:inline-block;border:0;cursor:pointer;background:var(--ice);color:#04202a;font:600 18px/1.2 var(--h);letter-spacing:.6px;text-transform:uppercase;text-decoration:none;text-align:center;padding:21px 38px 19px;border-radius:5px;transition:filter .15s}
+.btn:hover,button.go:hover{filter:brightness(1.12)}
+.btn.red,button.go{background:var(--red);color:#fff}
+.btn::before,button.go::before{content:"";position:absolute;inset:-9px -3px auto;height:19px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 20' preserveAspectRatio='none'%3E%3Cpath fill='%23fff' d='M2 12Q4 3 20 5Q38 0 60 4T110 3T160 4T205 3Q234 1 238 12Q234 17 226 12Q218 9 210 15Q202 19 194 12Q170 8 158 13Q148 19 138 12Q112 8 98 12Q90 20 80 13Q60 8 44 13Q34 18 26 12Q14 9 10 14Q4 17 2 12Z'/%3E%3C/svg%3E") 0 0/100% 100%;pointer-events:none}
+.btn::after{content:"";position:absolute;left:-34px;bottom:-32px;width:74px;height:74px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 90 90' fill='%2343d9e6'%3E%3Ccircle cx='41' cy='55' r='1.2'/%3E%3Ccircle cx='68' cy='56' r='2.6'/%3E%3Ccircle cx='8' cy='26' r='1.8'/%3E%3Ccircle cx='67' cy='50' r='1.2'/%3E%3Ccircle cx='47' cy='69' r='1.2'/%3E%3Ccircle cx='51' cy='38' r='1.8'/%3E%3Ccircle cx='28' cy='29' r='1.2'/%3E%3Ccircle cx='28' cy='38' r='1.8'/%3E%3Ccircle cx='84' cy='56' r='2.6'/%3E%3Ccircle cx='24' cy='57' r='2.6'/%3E%3Ccircle cx='18' cy='36' r='1.2'/%3E%3Ccircle cx='21' cy='33' r='2.6'/%3E%3Ccircle cx='72' cy='62' r='1.2'/%3E%3Ccircle cx='29' cy='32' r='4'/%3E%3Ccircle cx='50' cy='26' r='4'/%3E%3Ccircle cx='36' cy='56' r='1.8'/%3E%3Ccircle cx='41' cy='33' r='2.6'/%3E%3Ccircle cx='6' cy='40' r='4'/%3E%3Ccircle cx='33' cy='95' r='1.2'/%3E%3Ccircle cx='34' cy='45' r='2.6'/%3E%3Ccircle cx='59' cy='63' r='1.2'/%3E%3Ccircle cx='54' cy='44' r='2.6'/%3E%3Ccircle cx='36' cy='60' r='4'/%3E%3Ccircle cx='27' cy='36' r='1.2'/%3E%3Ccircle cx='67' cy='39' r='1.2'/%3E%3Ccircle cx='75' cy='56' r='4'/%3E%3Cpath d='M30 44Q36 26 50 34T72 40 66 60 44 64 30 44Z'/%3E%3Cpath d='M44 60h4v18q-2 4-4 0zM58 58h3v12q-1.5 3-3 0z'/%3E%3C/svg%3E") 0 0/contain;z-index:-1;pointer-events:none}
+.btn.red::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 90 90' fill='%23e0291f'%3E%3Ccircle cx='42' cy='63' r='2.6'/%3E%3Ccircle cx='68' cy='49' r='1.8'/%3E%3Ccircle cx='28' cy='33' r='1.8'/%3E%3Ccircle cx='47' cy='37' r='1.8'/%3E%3Ccircle cx='10' cy='70' r='4'/%3E%3Ccircle cx='65' cy='56' r='2.6'/%3E%3Ccircle cx='74' cy='24' r='2.6'/%3E%3Ccircle cx='30' cy='-5' r='4'/%3E%3Ccircle cx='57' cy='43' r='1.8'/%3E%3Ccircle cx='63' cy='67' r='1.2'/%3E%3Ccircle cx='19' cy='48' r='2.6'/%3E%3Ccircle cx='44' cy='56' r='2.6'/%3E%3Ccircle cx='32' cy='36' r='1.8'/%3E%3Ccircle cx='37' cy='26' r='1.2'/%3E%3Ccircle cx='7' cy='56' r='4'/%3E%3Ccircle cx='30' cy='57' r='4'/%3E%3Ccircle cx='41' cy='41' r='1.2'/%3E%3Ccircle cx='67' cy='44' r='1.2'/%3E%3Ccircle cx='42' cy='51' r='1.2'/%3E%3Ccircle cx='23' cy='37' r='2.6'/%3E%3Ccircle cx='40' cy='41' r='1.8'/%3E%3Ccircle cx='37' cy='39' r='2.6'/%3E%3Ccircle cx='72' cy='39' r='4'/%3E%3Ccircle cx='74' cy='70' r='4'/%3E%3Ccircle cx='29' cy='48' r='1.8'/%3E%3Ccircle cx='61' cy='56' r='2.6'/%3E%3Cpath d='M30 44Q36 26 50 34T72 40 66 60 44 64 30 44Z'/%3E%3Cpath d='M44 60h4v18q-2 4-4 0zM58 58h3v12q-1.5 3-3 0z'/%3E%3C/svg%3E")}
+.btn{isolation:isolate}
+
+header{position:sticky;top:0;z-index:9;background:#06141ef2}
+header>div{max-width:1440px;margin:auto;padding:14px var(--pad);display:flex;align-items:center;gap:28px}
+.logo{display:flex;align-items:center;gap:11px;font:700 20px/1.05 var(--h);text-transform:uppercase;text-decoration:none;white-space:nowrap}.logo .i{width:40px;height:40px;color:var(--ice)}.logo small{display:block;font-size:13px;font-weight:500;color:var(--hot);letter-spacing:1.9px}
+nav{display:flex;gap:22px;margin:0 auto;font-weight:600;font-size:15px}nav a{text-decoration:none}nav a:hover{color:var(--ice)}
+header .btn{font-size:16px;padding:16px 28px 14px}
+#top::after,.ny figure::before{content:"";position:absolute;inset:0 0 auto;height:56px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='56'%3E%3Cpath d='M0 6Q240 38 480 6' fill='none' stroke='%239fc4d0' stroke-width='1.5'/%3E%3Ccircle cx='20' cy='17.1' r='11' fill='%23ffd35a' opacity='.22'/%3E%3Cpath fill='%230a2a3a' d='M17.5 8.1h5v5h-5z'/%3E%3Ccircle cx='20' cy='17.1' r='4.5' fill='%23ffd35a'/%3E%3Cg transform='translate(50 12.1)'%3E%3Cpath fill='%23fff' d='M0 0h20v22H0z'/%3E%3Cpath stroke='%23e0291f' stroke-width='5' d='M0 0l20 22M20 0L0 22'/%3E%3C/g%3E%3Ccircle cx='100' cy='24.7' r='11' fill='%2346dbe6' opacity='.22'/%3E%3Cpath fill='%230a2a3a' d='M97.5 15.7h5v5h-5z'/%3E%3Ccircle cx='100' cy='24.7' r='4.5' fill='%2346dbe6'/%3E%3Ccircle cx='140' cy='27.7' r='11' fill='%23ffd35a' opacity='.22'/%3E%3Cpath fill='%230a2a3a' d='M137.5 18.7h5v5h-5z'/%3E%3Ccircle cx='140' cy='27.7' r='4.5' fill='%23ffd35a'/%3E%3Cg transform='translate(170 20.8)'%3E%3Cpath fill='%23ffc93c' d='M0 0h10v22H0z'/%3E%3Cpath fill='%231c5fae' d='M10 0h10v22H10z'/%3E%3C/g%3E%3Ccircle cx='220' cy='30.9' r='11' fill='%23ffd35a' opacity='.22'/%3E%3Cpath fill='%230a2a3a' d='M217.5 21.9h5v5h-5z'/%3E%3Ccircle cx='220' cy='30.9' r='4.5' fill='%23ffd35a'/%3E%3Ccircle cx='260' cy='30.9' r='11' fill='%23ff4a3d' opacity='.22'/%3E%3Cpath fill='%230a2a3a' d='M257.5 21.9h5v5h-5z'/%3E%3Ccircle cx='260' cy='30.9' r='4.5' fill='%23ff4a3d'/%3E%3Cg transform='translate(290 20.8)'%3E%3Cpath fill='%23e0291f' d='M0 0h20v22H0z'/%3E%3Cpath fill='%23fff' d='M7 0h6v22H7z'/%3E%3C/g%3E%3Ccircle cx='340' cy='27.7' r='11' fill='%23ffd35a' opacity='.22'/%3E%3Cpath fill='%230a2a3a' d='M337.5 18.7h5v5h-5z'/%3E%3Ccircle cx='340' cy='27.7' r='4.5' fill='%23ffd35a'/%3E%3Ccircle cx='380' cy='24.7' r='11' fill='%23ff4a3d' opacity='.22'/%3E%3Cpath fill='%230a2a3a' d='M377.5 15.7h5v5h-5z'/%3E%3Ccircle cx='380' cy='24.7' r='4.5' fill='%23ff4a3d'/%3E%3Cg transform='translate(410 12.1)'%3E%3Cpath fill='%231c5fae' d='M0 0h20v22H0z'/%3E%3Cpath fill='%23fff' d='M5 6h10v10H5z'/%3E%3C/g%3E%3Ccircle cx='460' cy='17.1' r='11' fill='%23ff4a3d' opacity='.22'/%3E%3Cpath fill='%230a2a3a' d='M457.5 8.1h5v5h-5z'/%3E%3Ccircle cx='460' cy='17.1' r='4.5' fill='%23ff4a3d'/%3E%3C/svg%3E") 50% 0/480px 56px repeat-x;pointer-events:none}
+
+#top{position:relative;overflow:hidden;min-height:min(860px,calc(100svh - 76px));display:flex;flex-direction:column;justify-content:flex-end;isolation:isolate}
+#top>img{position:absolute;z-index:-2;right:0;top:0;width:80%;height:100%;object-fit:cover;object-position:52% 40%;-webkit-mask-image:linear-gradient(90deg,#0000,#000 34%);mask-image:linear-gradient(90deg,#0000,#000 34%)}
+#top::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#06141ee6 12%,#06141e66 42%,#0000 62%),linear-gradient(0deg,#06141e 2%,#06141e99 18%,#0000 40%)}
+.snow{position:absolute;z-index:-1;inset:-420px 0 0;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420' fill='white'%3E%3Ccircle cx='245' cy='354' r='1.2' opacity='1'/%3E%3Ccircle cx='11' cy='105' r='2.4' opacity='0.75'/%3E%3Ccircle cx='75' cy='353' r='2.4' opacity='0.5'/%3E%3Ccircle cx='388' cy='270' r='1.8' opacity='1'/%3E%3Ccircle cx='46' cy='356' r='1.8' opacity='1'/%3E%3Ccircle cx='187' cy='85' r='1.8' opacity='0.5'/%3E%3Ccircle cx='272' cy='277' r='2.4' opacity='0.75'/%3E%3Ccircle cx='325' cy='114' r='2.4' opacity='0.5'/%3E%3Ccircle cx='412' cy='122' r='1.8' opacity='1'/%3E%3Ccircle cx='411' cy='116' r='1.2' opacity='1'/%3E%3Ccircle cx='252' cy='182' r='2.4' opacity='0.5'/%3E%3Ccircle cx='14' cy='404' r='1.8' opacity='0.75'/%3E%3Ccircle cx='132' cy='99' r='2.4' opacity='1'/%3E%3Ccircle cx='176' cy='228' r='2.4' opacity='0.75'/%3E%3Ccircle cx='186' cy='41' r='1.2' opacity='0.5'/%3E%3Ccircle cx='116' cy='240' r='1.2' opacity='0.75'/%3E%3Ccircle cx='104' cy='247' r='2.4' opacity='1'/%3E%3Ccircle cx='0' cy='245' r='2.4' opacity='0.75'/%3E%3Ccircle cx='409' cy='329' r='1.2' opacity='1'/%3E%3Ccircle cx='61' cy='198' r='2.4' opacity='0.5'/%3E%3Ccircle cx='244' cy='91' r='1.8' opacity='1'/%3E%3Ccircle cx='170' cy='44' r='2.4' opacity='0.75'/%3E%3Ccircle cx='237' cy='205' r='2.4' opacity='0.5'/%3E%3Ccircle cx='371' cy='81' r='1.2' opacity='0.5'/%3E%3Ccircle cx='14' cy='77' r='2.4' opacity='0.75'/%3E%3Ccircle cx='412' cy='335' r='1.2' opacity='1'/%3E%3Ccircle cx='305' cy='242' r='2.4' opacity='0.75'/%3E%3Ccircle cx='79' cy='280' r='2.4' opacity='0.5'/%3E%3Ccircle cx='10' cy='7' r='2.4' opacity='1'/%3E%3Ccircle cx='52' cy='269' r='2.4' opacity='0.5'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420' fill='white'%3E%3Ccircle cx='222' cy='99' r='3' opacity='0.5'/%3E%3Ccircle cx='128' cy='108' r='3.8' opacity='1'/%3E%3Ccircle cx='123' cy='391' r='3.8' opacity='0.75'/%3E%3Ccircle cx='278' cy='214' r='3' opacity='0.5'/%3E%3Ccircle cx='378' cy='181' r='3.8' opacity='1'/%3E%3Ccircle cx='298' cy='417' r='3.8' opacity='1'/%3E%3Ccircle cx='66' cy='272' r='3' opacity='1'/%3E%3Ccircle cx='261' cy='9' r='3.8' opacity='0.5'/%3E%3Ccircle cx='311' cy='2' r='3' opacity='0.5'/%3E%3Ccircle cx='72' cy='242' r='3' opacity='1'/%3E%3Ccircle cx='31' cy='166' r='3.8' opacity='0.5'/%3E%3Ccircle cx='286' cy='29' r='3' opacity='0.5'/%3E%3C/svg%3E") 90px 60px;animation:fall 17s linear infinite}
+@keyframes fall{to{transform:translateY(420px)}}
+.lead{width:100%;max-width:1440px;margin:auto;padding:80px var(--pad) 40px}
+.geo{font:500 15px/1.3 var(--h);letter-spacing:1.6px;color:var(--ice);text-transform:uppercase;margin-bottom:14px}
+h1{padding-top:.16em;margin-top:-.16em;font-size:clamp(52px,6.7vw,98px);line-height:1.02;background:linear-gradient(#fff 30%,#b9ecf3 72%,#5fd3e2);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead p.t{font-size:clamp(18px,1.6vw,23px);line-height:1.45;max-width:23em;margin:18px 0 20px}
+.sum{font:700 clamp(34px,3.2vw,46px)/1 var(--h);margin-bottom:32px}.sum small{font:500 16px Manrope,sans-serif;color:#d5e4e9;margin-left:6px}
+.feat{max-width:calc(1440px - 2*var(--pad));width:calc(100% - 2*var(--pad));margin:0 auto 26px;display:grid;grid-template-columns:repeat(4,1fr);background:#071a26d9;border:1px solid var(--line);border-radius:14px;padding:20px 26px;gap:16px}
+.feat div{display:grid;grid-template-columns:auto 1fr;gap:0 14px;align-items:center}.feat .box{grid-row:1/3}.feat b{font:600 17px/1.2 var(--h);text-transform:uppercase;align-self:end}.feat span:last-child{color:var(--mute);font-size:14px;align-self:start}
+.box{display:grid;place-items:center;width:50px;height:50px;border:1px solid var(--line);border-radius:11px;color:var(--ice);background:#43d9e612}
+
+.gal{display:grid;grid-template-columns:2.05fr 1fr 1fr;grid-template-rows:repeat(2,minmax(0,1fr));gap:16px;height:clamp(420px,45vw,640px)}
+.ph{border:0;padding:0;border-radius:14px;overflow:hidden;cursor:zoom-in;background:var(--panel);min-height:0}.ph.big{grid-row:1/3}.ph img{height:100%;object-fit:cover;transition:transform .4s}.ph:hover img{transform:scale(1.04)}
+dialog{border:0;padding:0;background:none;max-width:min(1100px,94vw);width:100%;color:#fff}dialog::backdrop{background:#030c12e8}dialog img{max-height:80vh;object-fit:contain}dialog div{display:flex;justify-content:center;gap:12px;margin-top:14px}
+.sq{width:50px;height:50px;border:1px solid var(--ice);border-radius:11px;background:#071a26;color:var(--ice);font:600 22px/1 var(--h);cursor:pointer}
+
+.scs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.sc{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--panel)}.chart{display:block;width:100%}
+.sc div{padding:20px 24px 24px;display:grid;grid-template-columns:1fr auto;gap:8px 16px;align-items:center}.sc h3{font-size:27px}.sc span{border:1px solid var(--ice);color:var(--ice);border-radius:7px;padding:6px 12px;font:500 14px/1.2 var(--h);text-transform:uppercase;letter-spacing:.5px}.sc p{grid-column:1/-1;color:#d0dfe4}
+
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:36px clamp(32px,4.5vw,72px);align-items:center}
+.two figure{position:relative}.two figure img{border-radius:14px;aspect-ratio:1.4;object-fit:cover}
+.ny figure::before{inset:-8px 0 auto;z-index:1}
+.two p.t{font-size:18px;color:#d9e7eb;margin:22px 0 26px;max-width:32em}
+.chips{list-style:none;margin:0 0 36px;padding:0;display:flex;flex-wrap:wrap;gap:12px}.chips li{display:flex;align-items:center;gap:9px;border:1px solid var(--line);border-radius:9px;padding:11px 16px;font:500 16px/1.2 var(--h);text-transform:uppercase}.chips .i{width:21px;height:21px;color:var(--ice)}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.cards.c2{grid-template-columns:repeat(2,minmax(0,1fr));margin:0 0 38px}
+.card{border:1px solid var(--line);border-radius:14px;padding:24px;background:var(--panel)}.card h3{margin:18px 0 8px;color:var(--ice)}.card p{color:#c9d9df;font-size:15.5px}
+.card.x{border-color:#ff5a4d59}.card.x h3,.card.x .box{color:var(--hot)}.card.x .box{border-color:#ff5a4d59;background:#ff5a4d14}
+.st{position:relative}.st>b{font:700 44px/1 var(--h);color:var(--ice)}.st>.i{position:absolute;right:22px;top:26px;width:34px;height:34px;color:var(--ice)}.st h3{color:#fff}.st:not(:last-child)::after{content:"→";position:absolute;right:-15px;top:44%;color:var(--hot);font:700 22px/1 Arial;z-index:1}
+.stat{margin-top:16px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;border:1px solid var(--line);border-radius:14px;padding:22px 26px}.stat div{display:grid;grid-template-columns:auto 1fr;gap:0 14px;align-items:center}.stat .i{grid-row:1/3;width:34px;height:34px;color:var(--ice)}.stat span{font:500 14px/1.3 var(--h);text-transform:uppercase;color:var(--ice)}.stat b{font:600 20px/1.2 var(--h)}
+
+#quotes{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}#quotes figure{flex:0 0 calc((100% - 32px)/3);scroll-snap-align:start;border:1px solid var(--line);border-radius:14px;padding:28px;background:var(--panel);display:flex;flex-direction:column;justify-content:space-between;gap:26px}
+#quotes h3{color:var(--ice);margin-bottom:12px}#quotes blockquote{font-size:16.5px}#quotes figure>div::before{content:"“";display:block;font:700 70px/.8 var(--h);color:var(--ice);height:40px}
+figcaption{display:flex;align-items:center;flex-wrap:wrap;gap:10px;gap:10px;font-size:15px;font-weight:600;color:var(--mute);border-top:1px solid var(--line);padding-top:16px}
+.arr{display:flex;justify-content:flex-end;gap:10px;margin-top:20px}
+
+details{border:1px solid var(--line);border-radius:12px;background:var(--panel);margin-top:12px}summary{display:flex;align-items:center;gap:26px;padding:21px 26px;cursor:pointer;list-style:none;font:600 21px/1.25 var(--h);text-transform:uppercase}summary::-webkit-details-marker{display:none}summary b{color:var(--ice);font-size:25px}summary::after{content:"+";margin-left:auto;color:var(--ice);font-size:30px;line-height:1}details[open] summary::after{content:"–"}details p{padding:0 26px 24px 80px;max-width:50em;color:#d0dfe4}
+
+.fin{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:16px}.fin>div{border:1px solid var(--line);border-radius:14px;padding:clamp(24px,3vw,42px);background:var(--panel)}
+.fin .big{font:700 clamp(54px,6vw,88px)/1 var(--h);color:var(--ice)}.fin ul{margin:22px 0 0;padding:0;list-style:none;display:grid;gap:13px}.fin li{display:flex;gap:12px;align-items:center}.fin li .i{color:var(--ice)}
+#form{scroll-margin-top:90px}.fin .f{border-color:#ff5a4d73;display:flex;flex-direction:column;justify-content:center}.fin h3{font-size:clamp(27px,2.7vw,38px)}.fin .f>p{margin:12px 0 30px;color:#d5e4e9;font-size:17px}
+.row{display:grid;gap:22px}input{width:100%;border:1px solid #7fa3b0;border-radius:6px;background:#04101a;color:#fff;font:600 21px/1.2 Manrope,sans-serif;padding:19px 20px}input::placeholder{color:#8ba6b0}
+.law{font-size:13px;color:var(--mute);margin-top:14px}.err{color:#ff9c92;font-weight:700;margin-top:12px}.err:empty{display:none}.thanks{font:600 26px/1.35 var(--h)}.thanks small{display:block;font:400 14px Manrope,sans-serif;margin-top:8px;color:var(--mute)}
+
+footer{position:relative;overflow:hidden;margin-top:20px}.sea{display:block;width:100%;height:120px}.sea path{animation:sway 7s ease-in-out infinite alternate}.sea path:nth-child(2){animation-duration:9s;animation-direction:alternate-reverse}@keyframes sway{from{transform:translateX(-30px)}to{transform:translateX(0)}}
+footer>div{background:#0f5063;padding:20px var(--pad) 30px;display:flex;flex-wrap:wrap;gap:10px 40px;justify-content:space-between;font-size:14.5px}
+.bar{display:none}
+@media(max-width:1080px){nav{display:none}header .btn{margin-left:auto}.cards,.feat,.stat{grid-template-columns:repeat(2,1fr)}.st::after{display:none}#quotes figure{flex-basis:calc((100% - 16px)/2)}}
+@media(max-width:760px){
+ html{scroll-padding-top:84px}
+ header>div{padding-block:10px}.logo{font-size:17px}.logo .i{width:34px;height:34px}.logo small{font-size:11.5px}header .btn{display:none}
+ #top{min-height:0}#top>img{width:100%;height:auto;aspect-ratio:1.2;object-position:45% 40%;-webkit-mask-image:linear-gradient(#000 62%,#0000);mask-image:linear-gradient(#000 62%,#0000)}#top::before{background:linear-gradient(#0000 38vw,#06141ef2 66vw)}
+ .lead{padding:64vw var(--pad) 32px}.geo{font-size:13px;margin-bottom:8px}h1{font-size:14.6vw}.lead p.t{margin:12px 0 14px;font-size:17px}.sum{margin-bottom:26px}.btn{display:block}.btn::after{left:-14px}
+ .feat{padding:18px;gap:18px 12px}.feat div{display:block}.feat .box{margin-bottom:10px;width:42px;height:42px}.feat b{display:block;font-size:16px}
+ .hd{margin-bottom:24px}.hd .btn{margin:0;width:100%;order:5}
+ .gal{height:auto;grid-template-columns:1fr 1fr;grid-template-rows:none;gap:10px}.ph{aspect-ratio:1.35}.ph.big{grid-row:auto;grid-column:1/3;aspect-ratio:1.15}
+ #form{order:-1;scroll-margin-top:0}.scs,.two,.fin{grid-template-columns:minmax(0,1fr)}.sc div{padding:16px 18px 20px}.sc h3{font-size:23px}
+ .cards{grid-template-columns:1fr}.cards.c2{grid-template-columns:1fr}.card{padding:20px}.stat{padding:18px;gap:18px 10px}.stat div{gap:0 10px}.stat b{font-size:17px}.stat .i{width:28px;height:28px}
+ #quotes figure{flex-basis:88%;padding:22px}
+ summary{padding:17px 16px;gap:14px;font-size:17.5px}summary b{font-size:20px}details p{padding:0 16px 20px}
+ .sea{height:70px}footer>div{padding-bottom:96px}
+ .bar{display:block;position:fixed;inset:auto 0 0;z-index:8;padding:14px 12px 10px;background:linear-gradient(#0000,#06141e 45%);transform:translateY(110%);visibility:hidden;transition:transform .2s,visibility .2s}.bar.on{transform:none;visibility:visible}.bar .btn{padding:18px}.bar .btn::after{display:none}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.snow,.sea path{animation:none}.bar,.ph img{transition:none}}
+</style>
+</head>
+<body>
+<svg hidden><symbol id="i-tank" viewBox="0 0 24 24"><path d="M3 15h18l-2 4H5zM6 15v-3h11l2 3M9 12V9h5v3M14 10h7"/></symbol><symbol id="i-duo" viewBox="0 0 24 24"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M2 20c0-4 3-6 6-6s6 2 6 6M15 14c4-.5 7 1.5 7 5"/></symbol><symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 2v20M3.3 7l17.4 10M20.7 7L3.3 17M9 3.5l3 2.5 3-2.5M9 20.5l3-2.5 3 2.5"/></symbol><symbol id="i-helm" viewBox="0 0 24 24"><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="1.5"/><path d="M12 2v8.5M12 13.5V22M2 12h8.5M13.5 12H22M5 5l6 6M13 13l6 6M19 5l-6 6M11 13l-6 6"/></symbol><symbol id="i-anchor" viewBox="0 0 24 24"><circle cx="12" cy="4.5" r="2.5"/><path d="M12 7v14M7.5 10.5h9M4 14c0 4 3.5 7 8 7s8-3 8-7M2.5 16L4 13.5 6.5 15M21.5 16L20 13.5 17.5 15"/></symbol><symbol id="i-buoy" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M5.6 5.6l3.6 3.6M14.8 14.8l3.6 3.6M18.4 5.6l-3.6 3.6M9.2 14.8l-3.6 3.6"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 2a12 12 0 0 0 5.5 5.5L16 13l5 2v4c0 1-1 2-2 2C10 21 3 14 3 5c0-1 1-2 2-2z"/></symbol><symbol id="i-light" viewBox="0 0 24 24"><path d="M9 21l1-12h4l1 12zM9 9h6V6H9zM10 6l2-3 2 3M3 5l4 1.5M3 10l4-1.5M21 5l-4 1.5M21 10l-4-1.5M7 21h10"/></symbol><symbol id="i-rise" viewBox="0 0 24 24"><path d="M12 3v18M12 3l-3 3M12 3l3 3M12 21l-3-3M12 21l3-3M4 3h4M4 21h4"/></symbol><symbol id="i-weight" viewBox="0 0 24 24"><path d="M5 9h14l2 12H3zM9 9a3 3 0 1 1 6 0"/></symbol><symbol id="i-mask" viewBox="0 0 24 24"><path d="M4 8c5-3 11-3 16 0v5c0 4-4 8-8 8s-8-4-8-8zM6 10h12v3l-4 1-2-1-2 1-4-1z"/></symbol></svg>
+<header id="head"><div>
+  <a class="logo" href="#top"><svg class="i" aria-hidden="true"><use href="#i-anchor"/></svg><span>Пейнтбол на танках<small>Владивосток</small></span></a>
+  <nav aria-label="Разделы"><a href="#gallery">Галерея</a><a href="#scenarios">Сценарии</a><a href="#duo">Вдвоём</a><a href="#how">Как проходит</a><a href="#rev">Отзывы</a><a href="#faq">Вопросы</a></nav>
+  <a class="btn red" href="#form" data-cta>Забронировать</a>
+</div></header>
+<main>
+<section id="top">
+  <img src="img/winter-hero.webp" width="1672" height="941" fetchpriority="high" alt="Два игрока в масках в башнях мини-танков на снегу, броня в жёлтой и зелёной краске">
+  <div class="snow" aria-hidden="true"></div>
+  <div class="lead">
+    <p class="geo">43°07′ N 131°53′ E · 1–10 января</p>
+    <h1>Пейнтбол<br>на танках</h1>
+    <p class="t">Новогодние морские манёвры на суше. У каждого свой мини-танк: сами ведёте, сами стреляете краской.</p>
+    <p class="sum">7 900 ₽ <small>за час с человека</small></p>
+    <a class="btn " href="#form" data-cta>Забронировать игру</a>
+  </div>
+  <div class="feat">
+    <div><span class="box"><svg class="i" aria-hidden="true"><use href="#i-tank"/></svg></span><b>Настоящие гусеницы</b><span>башня крутится и стреляет</span></div>
+    <div><span class="box"><svg class="i" aria-hidden="true"><use href="#i-duo"/></svg></span><b>Хватит двоих</b><span>а биатлон можно и одному</span></div>
+    <div><span class="box"><svg class="i" aria-hidden="true"><use href="#i-helm"/></svg></span><b>Учим за 5–10 минут</b><span>два рычага вместо руля</span></div>
+    <div><span class="box"><svg class="i" aria-hidden="true"><use href="#i-snow"/></svg></span><b>Играем по снегу</b><span>бегать не нужно</span></div>
+  </div>
+</section>
+
+<section id="gallery"><div class="w">
+  <div class="hd"><h2>Зимняя <em>галерея</em></h2><p>Снег, броня и много краски. Нажмите на фото, чтобы рассмотреть.</p></div>
+  <div class="gal"><button class="ph big" data-i="0"><img src="img/winter-crew.webp" alt="Четыре экипажа в масках машут из башен мини-танков на снегу" loading="lazy"></button><button class="ph" data-i="1"><img src="img/winter-team.webp" alt="Компания в камуфляже радуется рядом с танками в краске" loading="lazy"></button><button class="ph" data-i="2"><img src="img/winter-guests.webp" alt="Гости фотографируются у танков среди домиков полигона" loading="lazy"></button><button class="ph" data-i="3"><img src="img/winter-field.webp" alt="Зимний полигон сверху: колонна танков и крепость" loading="lazy"></button><button class="ph" data-i="4"><img src="img/winter-hero.webp" alt="Два танка в жёлтой и зелёной краске" loading="lazy"></button></div>
+</div></section>
+
+<section id="scenarios"><div class="w">
+  <div class="hd"><h2>Карта<br><span class="r">сражений</span></h2><p>Четыре сценария. Выбирайте курс под свой экипаж: <em>от одного до десяти человек</em>.</p><a class="btn " href="#form" data-cta>Начать игру</a></div>
+  <div class="scs"><article class="sc"><svg class="chart" viewBox="0 0 600 340" role="img" aria-label="Схема дуэли: два танка идут навстречу друг другу"><path fill="#cfe8ee" d="M0 0h600v340H0z"/><g fill="none" stroke="#8fbfcc"><path d="M-10 80Q120 10 250 60T480 40 620 90M-10 130Q90 220 220 190T430 290 620 250M-10 290Q140 250 260 300T620 310"/></g><g stroke="#7aa9b7" stroke-width=".7" opacity=".7"><path d="M0 113h600M0 226h600M150 0v340M300 0v340M450 0v340"/></g><g font-size="12" fill="#4b7583" font-family="Manrope,sans-serif" font-style="italic"><text x="157" y="315">27</text><text x="84" y="154">5</text><text x="527" y="254">17</text><text x="408" y="131">5</text><text x="519" y="38">14</text><text x="463" y="25">24</text><text x="476" y="160">25</text><text x="254" y="76">12</text><text x="51" y="35">2</text><text x="574" y="28">14</text><text x="241" y="240">25</text><text x="49" y="294">9</text><text x="468" y="277">19</text><text x="258" y="200">9</text><text x="244" y="259">11</text><text x="42" y="237">19</text><text x="122" y="119">22</text><text x="323" y="85">25</text><text x="360" y="280">15</text><text x="539" y="121">11</text><text x="310" y="279">18</text><text x="422" y="41">17</text><text x="268" y="230">15</text><text x="197" y="211">19</text><text x="403" y="68">16</text><text x="540" y="79">26</text></g><g transform="translate(150 110) scale(1)"><path d="M-95-20Q-70-70-10-62T80-48 98 18 30 60-60 52-95-20Z" fill="#a9d6e2"/><path d="M-72-14Q-54-50-8-45T60-34 74 14 24 42-44 38-72-14Z" fill="#fff" stroke="#5b7f8c" stroke-width="1.5"/><path d="M-40-8Q-30-28-4-26T34-18 40 8 12 22-26 18-40-8Z" fill="none" stroke="#9db7c0"/></g><g transform="translate(440 215) scale(1.15)"><path d="M-95-20Q-70-70-10-62T80-48 98 18 30 60-60 52-95-20Z" fill="#a9d6e2"/><path d="M-72-14Q-54-50-8-45T60-34 74 14 24 42-44 38-72-14Z" fill="#fff" stroke="#5b7f8c" stroke-width="1.5"/><path d="M-40-8Q-30-28-4-26T34-18 40 8 12 22-26 18-40-8Z" fill="none" stroke="#9db7c0"/></g><g transform="translate(330 60) scale(0.5)"><path d="M-95-20Q-70-70-10-62T80-48 98 18 30 60-60 52-95-20Z" fill="#a9d6e2"/><path d="M-72-14Q-54-50-8-45T60-34 74 14 24 42-44 38-72-14Z" fill="#fff" stroke="#5b7f8c" stroke-width="1.5"/><path d="M-40-8Q-30-28-4-26T34-18 40 8 12 22-26 18-40-8Z" fill="none" stroke="#9db7c0"/></g><path fill="none" stroke="#c21f4b" stroke-width="3.5" stroke-dasharray="11 7" d="M70 285Q190 200 285 175M530 60Q420 90 330 150"/><g transform="translate(70 285) rotate(-32)"><rect x="-21" y="-15" width="42" height="30" rx="3" fill="#0c2f45"/><path d="M-21-15h42v6h-42zM-21 9h42v6h-42z" fill="#0008"/><path d="M4-2.5h32v5H4z" fill="#0c2f45" stroke="#fff" stroke-width="1"/><circle r="8.5" fill="#0c2f45" stroke="#fff" stroke-width="2"/></g><g transform="translate(530 60) rotate(158)"><rect x="-21" y="-15" width="42" height="30" rx="3" fill="#d3261c"/><path d="M-21-15h42v6h-42zM-21 9h42v6h-42z" fill="#0008"/><path d="M4-2.5h32v5H4z" fill="#d3261c" stroke="#fff" stroke-width="1"/><circle r="8.5" fill="#d3261c" stroke="#fff" stroke-width="2"/></g><path transform="translate(150 112) scale(1)" d="M0-22L12-4H6L15 10H-15L-6-4H-12Z" fill="#1d6b57" stroke="#fff" stroke-width="1.5"/><path transform="translate(440 215) scale(1)" d="M0-22L12-4H6L15 10H-15L-6-4H-12Z" fill="#1d6b57" stroke="#fff" stroke-width="1.5"/><path transform="translate(465 225) scale(0.8)" d="M0-22L12-4H6L15 10H-15L-6-4H-12Z" fill="#1d6b57" stroke="#fff" stroke-width="1.5"/><g fill="#e8c400"><circle cx="306" cy="164" r="15"/><circle cx="326" cy="150" r="5"/><circle cx="288" cy="184" r="6"/><circle cx="318" cy="184" r="4"/></g></svg><div><h3>Дуэль</h3><span>Вас двое</span><p>Один на один. Обходите острова, ловите соперника в прицел и красите ему броню.</p></div></article><article class="sc"><svg class="chart" viewBox="0 0 600 340" role="img" aria-label="Схема биатлона: круг по трассе и три мишени"><path fill="#cfe8ee" d="M0 0h600v340H0z"/><g fill="none" stroke="#8fbfcc"><path d="M-10 80Q120 10 250 60T480 40 620 90M-10 130Q90 220 220 190T430 290 620 250M-10 290Q140 250 260 300T620 310"/></g><g stroke="#7aa9b7" stroke-width=".7" opacity=".7"><path d="M0 113h600M0 226h600M150 0v340M300 0v340M450 0v340"/></g><g font-size="12" fill="#4b7583" font-family="Manrope,sans-serif" font-style="italic"><text x="77" y="70">4</text><text x="389" y="110">25</text><text x="335" y="152">21</text><text x="237" y="42">20</text><text x="182" y="244">22</text><text x="422" y="284">13</text><text x="577" y="251">18</text><text x="294" y="42">2</text><text x="392" y="262">12</text><text x="409" y="240">18</text><text x="188" y="310">7</text><text x="261" y="142">2</text><text x="200" y="190">7</text><text x="159" y="285">18</text><text x="388" y="287">23</text><text x="206" y="252">27</text><text x="444" y="292">26</text><text x="392" y="205">13</text><text x="476" y="106">26</text><text x="429" y="260">22</text><text x="563" y="151">17</text><text x="305" y="279">18</text><text x="547" y="205">23</text><text x="485" y="260">13</text><text x="487" y="273">23</text><text x="247" y="190">24</text></g><g transform="translate(300 175) scale(1.15)"><path d="M-95-20Q-70-70-10-62T80-48 98 18 30 60-60 52-95-20Z" fill="#a9d6e2"/><path d="M-72-14Q-54-50-8-45T60-34 74 14 24 42-44 38-72-14Z" fill="#fff" stroke="#5b7f8c" stroke-width="1.5"/><path d="M-40-8Q-30-28-4-26T34-18 40 8 12 22-26 18-40-8Z" fill="none" stroke="#9db7c0"/></g><g transform="translate(95 265) scale(0.6)"><path d="M-95-20Q-70-70-10-62T80-48 98 18 30 60-60 52-95-20Z" fill="#a9d6e2"/><path d="M-72-14Q-54-50-8-45T60-34 74 14 24 42-44 38-72-14Z" fill="#fff" stroke="#5b7f8c" stroke-width="1.5"/><path d="M-40-8Q-30-28-4-26T34-18 40 8 12 22-26 18-40-8Z" fill="none" stroke="#9db7c0"/></g><g transform="translate(520 75) scale(0.65)"><path d="M-95-20Q-70-70-10-62T80-48 98 18 30 60-60 52-95-20Z" fill="#a9d6e2"/><path d="M-72-14Q-54-50-8-45T60-34 74 14 24 42-44 38-72-14Z" fill="#fff" stroke="#5b7f8c" stroke-width="1.5"/><path d="M-40-8Q-30-28-4-26T34-18 40 8 12 22-26 18-40-8Z" fill="none" stroke="#9db7c0"/></g><path fill="none" stroke="#c21f4b" stroke-width="3.5" stroke-dasharray="11 7" d="M70 60Q230 10 400 60T530 200 380 300 150 290 60 170Z"/><g transform="translate(150 34) rotate(-6)"><rect x="-21" y="-15" width="42" height="30" rx="3" fill="#0c2f45"/><path d="M-21-15h42v6h-42zM-21 9h42v6h-42z" fill="#0008"/><path d="M4-2.5h32v5H4z" fill="#0c2f45" stroke="#fff" stroke-width="1"/><circle r="8.5" fill="#0c2f45" stroke="#fff" stroke-width="2"/></g><g transform="translate(440 110)"><circle r="15" fill="#fff" stroke="#d3261c" stroke-width="5"/><circle r="5" fill="#d3261c"/></g><g transform="translate(462 262)"><circle r="15" fill="#fff" stroke="#d3261c" stroke-width="5"/><circle r="5" fill="#d3261c"/></g><g transform="translate(150 235)"><circle r="15" fill="#fff" stroke="#d3261c" stroke-width="5"/><circle r="5" fill="#d3261c"/></g><path transform="translate(290 170) scale(1)" d="M0-22L12-4H6L15 10H-15L-6-4H-12Z" fill="#1d6b57" stroke="#fff" stroke-width="1.5"/><path transform="translate(320 190) scale(0.8)" d="M0-22L12-4H6L15 10H-15L-6-4H-12Z" fill="#1d6b57" stroke="#fff" stroke-width="1.5"/><path d="M52 42v36M88 42v36" stroke="#0c2f45" stroke-width="5"/><path d="M52 42h36v9H52z" fill="#0c2f45"/></svg><div><h3>Танковый биатлон</h3><span>Можно одному</span><p>Круг по трассе на время и стрельба по мишеням. Второй круг всегда хочется пройти быстрее.</p></div></article><article class="sc"><svg class="chart" viewBox="0 0 600 340" role="img" aria-label="Схема захвата флага: путь к чужой базе"><path fill="#cfe8ee" d="M0 0h600v340H0z"/><g fill="none" stroke="#8fbfcc"><path d="M-10 80Q120 10 250 60T480 40 620 90M-10 130Q90 220 220 190T430 290 620 250M-10 290Q140 250 260 300T620 310"/></g><g stroke="#7aa9b7" stroke-width=".7" opacity=".7"><path d="M0 113h600M0 226h600M150 0v340M300 0v340M450 0v340"/></g><g font-size="12" fill="#4b7583" font-family="Manrope,sans-serif" font-style="italic"><text x="263" y="302">6</text><text x="398" y="266">22</text><text x="87" y="30">17</text><text x="285" y="306">9</text><text x="216" y="264">19</text><text x="507" y="227">22</text><text x="174" y="142">22</text><text x="175" y="291">14</text><text x="35" y="56">7</text><text x="63" y="178">26</text><text x="51" y="161">17</text><text x="416" y="242">14</text><text x="475" y="92">13</text><text x="119" y="42">6</text><text x="526" y="135">10</text><text x="466" y="178">15</text><text x="539" y="221">20</text><text x="379" y="297">20</text><text x="437" y="142">12</text><text x="49" y="167">21</text><text x="187" y="191">19</text><text x="126" y="132">22</text><text x="293" y="169">5</text><text x="84" y="270">22</text><text x="515" y="69">13</text><text x="88" y="234">6</text></g><g transform="translate(150 110) scale(1)"><path d="M-95-20Q-70-70-10-62T80-48 98 18 30 60-60 52-95-20Z" fill="#a9d6e2"/><path d="M-72-14Q-54-50-8-45T60-34 74 14 24 42-44 38-72-14Z" fill="#fff" stroke="#5b7f8c" stroke-width="1.5"/><path d="M-40-8Q-30-28-4-26T34-18 40 8 12 22-26 18-40-8Z" fill="none" stroke="#9db7c0"/></g><g transform="translate(440 215) scale(1.15)"><path d="M-95-20Q-70-70-10-62T80-48 98 18 30 60-60 52-95-20Z" fill="#a9d6e2"/><path d="M-72-14Q-54-50-8-45T60-34 74 14 24 42-44 38-72-14Z" fill="#fff" stroke="#5b7f8c" stroke-width="1.5"/><path d="M-40-8Q-30-28-4-26T34-18 40 8 12 22-26 18-40-8Z" fill="none" stroke="#9db7c0"/></g><g transform="translate(330 60) scale(0.5)"><path d="M-95-20Q-70-70-10-62T80-48 98 18 30 60-60 52-95-20Z" fill="#a9d6e2"/><path d="M-72-14Q-54-50-8-45T60-34 74 14 24 42-44 38-72-14Z" fill="#fff" stroke="#5b7f8c" stroke-width="1.5"/><path d="M-40-8Q-30-28-4-26T34-18 40 8 12 22-26 18-40-8Z" fill="none" stroke="#9db7c0"/></g><path d="M48 196v-52" stroke="#0c2f45" stroke-width="4"/><path d="M50 144h34l-9 10 9 10h-34z" fill="#0c2f45"/><path d="M530 176v-52" stroke="#0c2f45" stroke-width="4"/><path d="M532 124h34l-9 10 9 10h-34z" fill="#d3261c"/><path fill="none" stroke="#c21f4b" stroke-width="3.5" stroke-dasharray="11 7" d="M110 170Q230 290 330 170T510 160"/><g transform="translate(110 170) rotate(38)"><rect x="-21" y="-15" width="42" height="30" rx="3" fill="#0c2f45"/><path d="M-21-15h42v6h-42zM-21 9h42v6h-42z" fill="#0008"/><path d="M4-2.5h32v5H4z" fill="#0c2f45" stroke="#fff" stroke-width="1"/><circle r="8.5" fill="#0c2f45" stroke="#fff" stroke-width="2"/></g><g transform="translate(90 250) rotate(-10)"><rect x="-21" y="-15" width="42" height="30" rx="3" fill="#0c2f45"/><path d="M-21-15h42v6h-42zM-21 9h42v6h-42z" fill="#0008"/><path d="M4-2.5h32v5H4z" fill="#0c2f45" stroke="#fff" stroke-width="1"/><circle r="8.5" fill="#0c2f45" stroke="#fff" stroke-width="2"/></g><g transform="translate(560 285) rotate(190)"><rect x="-21" y="-15" width="42" height="30" rx="3" fill="#d3261c"/><path d="M-21-15h42v6h-42zM-21 9h42v6h-42z" fill="#0008"/><path d="M4-2.5h32v5H4z" fill="#d3261c" stroke="#fff" stroke-width="1"/><circle r="8.5" fill="#d3261c" stroke="#fff" stroke-width="2"/></g><g transform="translate(470 90) rotate(170)"><rect x="-21" y="-15" width="42" height="30" rx="3" fill="#d3261c"/><path d="M-21-15h42v6h-42zM-21 9h42v6h-42z" fill="#0008"/><path d="M4-2.5h32v5H4z" fill="#d3261c" stroke="#fff" stroke-width="1"/><circle r="8.5" fill="#d3261c" stroke="#fff" stroke-width="2"/></g><path transform="translate(150 108) scale(1)" d="M0-22L12-4H6L15 10H-15L-6-4H-12Z" fill="#1d6b57" stroke="#fff" stroke-width="1.5"/><path transform="translate(435 215) scale(1)" d="M0-22L12-4H6L15 10H-15L-6-4H-12Z" fill="#1d6b57" stroke="#fff" stroke-width="1.5"/></svg><div><h3>Захват флага</h3><span>От двоих</span><p>Прорваться к чужой базе, забрать флаг и вернуться под огнём.</p></div></article><article class="sc"><svg class="chart" viewBox="0 0 600 340" role="img" aria-label="Схема командного боя: пять танков против пяти"><path fill="#cfe8ee" d="M0 0h600v340H0z"/><g fill="none" stroke="#8fbfcc"><path d="M-10 80Q120 10 250 60T480 40 620 90M-10 130Q90 220 220 190T430 290 620 250M-10 290Q140 250 260 300T620 310"/></g><g stroke="#7aa9b7" stroke-width=".7" opacity=".7"><path d="M0 113h600M0 226h600M150 0v340M300 0v340M450 0v340"/></g><g font-size="12" fill="#4b7583" font-family="Manrope,sans-serif" font-style="italic"><text x="261" y="179">5</text><text x="425" y="269">6</text><text x="112" y="58">2</text><text x="431" y="305">11</text><text x="80" y="137">18</text><text x="569" y="208">10</text><text x="196" y="78">10</text><text x="239" y="37">22</text><text x="286" y="163">8</text><text x="188" y="182">11</text><text x="401" y="68">21</text><text x="365" y="222">18</text><text x="274" y="115">9</text><text x="504" y="167">4</text><text x="327" y="27">11</text><text x="339" y="284">8</text><text x="443" y="240">21</text><text x="315" y="244">16</text><text x="185" y="143">11</text><text x="285" y="46">4</text><text x="67" y="260">22</text><text x="307" y="289">19</text><text x="502" y="199">6</text><text x="220" y="58">15</text><text x="227" y="249">10</text><text x="208" y="206">15</text></g><g transform="translate(300 175) scale(1.15)"><path d="M-95-20Q-70-70-10-62T80-48 98 18 30 60-60 52-95-20Z" fill="#a9d6e2"/><path d="M-72-14Q-54-50-8-45T60-34 74 14 24 42-44 38-72-14Z" fill="#fff" stroke="#5b7f8c" stroke-width="1.5"/><path d="M-40-8Q-30-28-4-26T34-18 40 8 12 22-26 18-40-8Z" fill="none" stroke="#9db7c0"/></g><g transform="translate(180 300) scale(0.4)"><path d="M-95-20Q-70-70-10-62T80-48 98 18 30 60-60 52-95-20Z" fill="#a9d6e2"/><path d="M-72-14Q-54-50-8-45T60-34 74 14 24 42-44 38-72-14Z" fill="#fff" stroke="#5b7f8c" stroke-width="1.5"/><path d="M-40-8Q-30-28-4-26T34-18 40 8 12 22-26 18-40-8Z" fill="none" stroke="#9db7c0"/></g><g transform="translate(425 45) scale(0.42)"><path d="M-95-20Q-70-70-10-62T80-48 98 18 30 60-60 52-95-20Z" fill="#a9d6e2"/><path d="M-72-14Q-54-50-8-45T60-34 74 14 24 42-44 38-72-14Z" fill="#fff" stroke="#5b7f8c" stroke-width="1.5"/><path d="M-40-8Q-30-28-4-26T34-18 40 8 12 22-26 18-40-8Z" fill="none" stroke="#9db7c0"/></g><g transform="translate(60 50) rotate(0)"><rect x="-21" y="-15" width="42" height="30" rx="3" fill="#0c2f45"/><path d="M-21-15h42v6h-42zM-21 9h42v6h-42z" fill="#0008"/><path d="M4-2.5h32v5H4z" fill="#0c2f45" stroke="#fff" stroke-width="1"/><circle r="8.5" fill="#0c2f45" stroke="#fff" stroke-width="2"/></g><g transform="translate(540 50) rotate(180)"><rect x="-21" y="-15" width="42" height="30" rx="3" fill="#d3261c"/><path d="M-21-15h42v6h-42zM-21 9h42v6h-42z" fill="#0008"/><path d="M4-2.5h32v5H4z" fill="#d3261c" stroke="#fff" stroke-width="1"/><circle r="8.5" fill="#d3261c" stroke="#fff" stroke-width="2"/></g><g transform="translate(60 110) rotate(0)"><rect x="-21" y="-15" width="42" height="30" rx="3" fill="#0c2f45"/><path d="M-21-15h42v6h-42zM-21 9h42v6h-42z" fill="#0008"/><path d="M4-2.5h32v5H4z" fill="#0c2f45" stroke="#fff" stroke-width="1"/><circle r="8.5" fill="#0c2f45" stroke="#fff" stroke-width="2"/></g><g transform="translate(540 110) rotate(180)"><rect x="-21" y="-15" width="42" height="30" rx="3" fill="#d3261c"/><path d="M-21-15h42v6h-42zM-21 9h42v6h-42z" fill="#0008"/><path d="M4-2.5h32v5H4z" fill="#d3261c" stroke="#fff" stroke-width="1"/><circle r="8.5" fill="#d3261c" stroke="#fff" stroke-width="2"/></g><g transform="translate(60 170) rotate(0)"><rect x="-21" y="-15" width="42" height="30" rx="3" fill="#0c2f45"/><path d="M-21-15h42v6h-42zM-21 9h42v6h-42z" fill="#0008"/><path d="M4-2.5h32v5H4z" fill="#0c2f45" stroke="#fff" stroke-width="1"/><circle r="8.5" fill="#0c2f45" stroke="#fff" stroke-width="2"/></g><g transform="translate(540 170) rotate(180)"><rect x="-21" y="-15" width="42" height="30" rx="3" fill="#d3261c"/><path d="M-21-15h42v6h-42zM-21 9h42v6h-42z" fill="#0008"/><path d="M4-2.5h32v5H4z" fill="#d3261c" stroke="#fff" stroke-width="1"/><circle r="8.5" fill="#d3261c" stroke="#fff" stroke-width="2"/></g><g transform="translate(60 230) rotate(0)"><rect x="-21" y="-15" width="42" height="30" rx="3" fill="#0c2f45"/><path d="M-21-15h42v6h-42zM-21 9h42v6h-42z" fill="#0008"/><path d="M4-2.5h32v5H4z" fill="#0c2f45" stroke="#fff" stroke-width="1"/><circle r="8.5" fill="#0c2f45" stroke="#fff" stroke-width="2"/></g><g transform="translate(540 230) rotate(180)"><rect x="-21" y="-15" width="42" height="30" rx="3" fill="#d3261c"/><path d="M-21-15h42v6h-42zM-21 9h42v6h-42z" fill="#0008"/><path d="M4-2.5h32v5H4z" fill="#d3261c" stroke="#fff" stroke-width="1"/><circle r="8.5" fill="#d3261c" stroke="#fff" stroke-width="2"/></g><g transform="translate(60 290) rotate(0)"><rect x="-21" y="-15" width="42" height="30" rx="3" fill="#0c2f45"/><path d="M-21-15h42v6h-42zM-21 9h42v6h-42z" fill="#0008"/><path d="M4-2.5h32v5H4z" fill="#0c2f45" stroke="#fff" stroke-width="1"/><circle r="8.5" fill="#0c2f45" stroke="#fff" stroke-width="2"/></g><g transform="translate(540 290) rotate(180)"><rect x="-21" y="-15" width="42" height="30" rx="3" fill="#d3261c"/><path d="M-21-15h42v6h-42zM-21 9h42v6h-42z" fill="#0008"/><path d="M4-2.5h32v5H4z" fill="#d3261c" stroke="#fff" stroke-width="1"/><circle r="8.5" fill="#d3261c" stroke="#fff" stroke-width="2"/></g><path fill="none" stroke="#c21f4b" stroke-width="3.5" stroke-dasharray="11 7" d="M100 110Q190 60 290 60M500 230Q420 300 300 285"/><path transform="translate(300 170) scale(1)" d="M0-22L12-4H6L15 10H-15L-6-4H-12Z" fill="#1d6b57" stroke="#fff" stroke-width="1.5"/><path transform="translate(270 190) scale(0.8)" d="M0-22L12-4H6L15 10H-15L-6-4H-12Z" fill="#1d6b57" stroke="#fff" stroke-width="1.5"/><path transform="translate(330 185) scale(0.8)" d="M0-22L12-4H6L15 10H-15L-6-4H-12Z" fill="#1d6b57" stroke="#fff" stroke-width="1.5"/></svg><div><h3>Командный бой</h3><span>До 10 человек</span><p>Пять танков против пяти. Прикрываете своих, обходите чужих.</p></div></article></div>
+</div></section>
+
+<section class="ny" id="newyear"><div class="w two">
+  <div>
+    <h2>Новый год<br><em>с грохотом</em></h2>
+    <p class="t">Салаты доедены, сериал досмотрен, на картинге уже были. Пора сниматься с якоря: снег из-под гусениц, выстрел, и на броне друга расплывается краска. Проигравший чистит мандарины.</p>
+    <ul class="chips"><li><svg class="i" aria-hidden="true"><use href="#i-snow"/></svg>Снежный полигон</li><li><svg class="i" aria-hidden="true"><use href="#i-anchor"/></svg>1–10 января</li><li><svg class="i" aria-hidden="true"><use href="#i-mask"/></svg>Экипировка в цене</li></ul>
+    <a class="btn " href="#form" data-cta>Устроить праздник</a>
+  </div>
+  <figure><img src="img/winter-newyear.webp" width="1024" height="1024" loading="lazy" alt="Мини-танки в гирляндах и новогодних шапках, на броне надпись «С Новым Годом!»" style="object-position:50% 62%"></figure>
+</div></section>
+
+<section id="duo"><div class="w two">
+  <figure><img src="img/winter-battle.webp" width="900" height="700" loading="lazy" alt="Два экипажа рядом перед боем"></figure>
+  <div>
+    <h2>Экипаж<br><span class="r">из двоих</span></h2>
+    <p class="t">В обычном пейнтболе нужна команда. Здесь хватит пары танков, а если вы один, соперником станет секундомер.</p>
+    <div class="cards c2"><div class="card x"><span class="box"><svg class="i" aria-hidden="true"><use href="#i-duo"/></svg></span><h3>Вдвоём</h3><p>Дуэль. К концу часа по броне видно, кто кого.</p></div><div class="card x"><span class="box"><svg class="i" aria-hidden="true"><use href="#i-buoy"/></svg></span><h3>Одному</h3><p>Биатлон: трасса на время и мишени.</p></div></div>
+    <a class="btn red" href="#form" data-cta>Приехать вдвоём</a>
+  </div>
+</div></section>
+
+<section id="how"><div class="w">
+  <div class="hd"><h2>От звонка<br><em>до первого залпа</em></h2><p>Оставьте номер, остальное организуем мы.</p></div>
+  <div class="cards">
+    <div class="card st"><b>01</b><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><h3>Звонок</h3><p>Перезваниваем, отвечаем на вопросы и подбираем день и время.</p></div>
+    <div class="card st"><b>02</b><svg class="i" aria-hidden="true"><use href="#i-helm"/></svg><h3>Инструктаж</h3><p>Выдаём маску, перчатки и плащ. За 5–10 минут учим управлять рычагами.</p></div>
+    <div class="card st"><b>03</b><svg class="i" aria-hidden="true"><use href="#i-tank"/></svg><h3>Полный вперёд</h3><p>Выезжаете на полигон, крутите башню и стреляете краской.</p></div>
+    <div class="card st"><b>04</b><svg class="i" aria-hidden="true"><use href="#i-light"/></svg><h3>Разбор боя</h3><p>Считаете пятна на броне. Краска остаётся, спорить не о чем.</p></div>
+  </div>
+  <div class="stat"><div><svg class="i" aria-hidden="true"><use href="#i-rise"/></svg><span>Рост</span><b>от 145 см</b></div><div><svg class="i" aria-hidden="true"><use href="#i-weight"/></svg><span>Вес</span><b>до 130 кг</b></div><div><svg class="i" aria-hidden="true"><use href="#i-tank"/></svg><span>Танков</span><b>10, одноместные</b></div><div><svg class="i" aria-hidden="true"><use href="#i-snow"/></svg><span>Скорость</span><b>30+&nbsp;км/ч</b></div></div>
+</div></section>
+
+<section id="why"><div class="w">
+  <div class="hd"><h2>Почему <em>танки</em></h2><p>Скорость как на картинге, стрельба как в пейнтболе, а бегать не надо.</p></div>
+  <div class="cards"><div class="card "><span class="box"><svg class="i" aria-hidden="true"><use href="#i-tank"/></svg></span><h3>Свой танк у каждого</h3><p>Пассажиров нет: каждый сам ведёт и сам стреляет.</p></div><div class="card x"><span class="box"><svg class="i" aria-hidden="true"><use href="#i-buoy"/></svg></span><h3>Броня вместо синяков</h3><p>Почти все шары разбиваются о корпус, а не о вас.</p></div><div class="card "><span class="box"><svg class="i" aria-hidden="true"><use href="#i-duo"/></svg></span><h3>Не нужна команда</h3><p>В картинге не стреляют, в пейнтбол вдвоём не сыграть. Здесь можно и то и другое.</p></div><div class="card x"><span class="box"><svg class="i" aria-hidden="true"><use href="#i-snow"/></svg></span><h3>Зима не мешает</h3><p>Гусеницам снег только в радость.</p></div></div>
+</div></section>
+
+<section id="rev"><div class="w">
+  <div class="hd"><h2>Судовой <em>журнал</em></h2><p>Что говорят те, кто уже вернулся с полигона.</p></div>
+  <div id="quotes" tabindex="0" aria-label="Отзывы"></div>
+  <div class="arr"><button class="sq" data-s="-1" aria-label="Предыдущий отзыв">‹</button><button class="sq" data-s="1" aria-label="Следующий отзыв">›</button></div>
+</div></section>
+
+<section id="faq"><div class="w">
+  <div class="hd"><h2>Частые <em>вопросы</em></h2><p>Коротко о главном перед заездом.</p></div>
+  <details><summary><b>01</b><span>Можно приехать одному или вдвоём?</span></summary><p>Да. Вдвоём играете дуэль, одному подойдёт танковый биатлон: трасса на время и стрельба по мишеням.</p></details><details><summary><b>02</b><span>Сколько стоит и что входит?</span></summary><p>7 900 ₽ за час с человека, 1–10 января. Входят танк, инструктаж, маска, перчатки и плащ.</p></details><details><summary><b>03</b><span>Нужна ли подготовка?</span></summary><p>Нет. Танком управляют два рычага, инструктор объясняет за 5–10 минут.</p></details><details><summary><b>04</b><span>Играете в снег и мороз?</span></summary><p>Да, по снегу ездить даже веселее. Если погода станет опасной, перенесём игру.</p></details><details><summary><b>05</b><span>Больно ли, если попадут?</span></summary><p>Почти все шары разбиваются о броню. Если попадёт в вас, почувствуете шлепок. Лицо закрывает маска.</p></details><details><summary><b>06</b><span>Что надеть?</span></summary><p>Как на зимнюю прогулку: тёплый слой, непромокаемую обувь и вещи, которые не жалко испачкать.</p></details>
+</div></section>
+
+<section id="call"><div class="w">
+  <div class="hd"><h2>Отдать <span class="r">швартовы</span></h2><p>Час в своём танке на новогодних праздниках. Хватит и двоих.</p></div>
+  <div class="fin">
+    <div><p class="big">7 900 ₽</p><p>за час с человека, 1–10 января</p><ul><li><svg class="i" aria-hidden="true"><use href="#i-tank"/></svg>Свой танк на весь час</li><li><svg class="i" aria-hidden="true"><use href="#i-helm"/></svg>Инструктаж</li><li><svg class="i" aria-hidden="true"><use href="#i-mask"/></svg>Маска, перчатки и плащ</li></ul></div>
+    <div class="f" id="form"><h3>Оставьте номер</h3><p>Перезвоним, ответим на вопросы, подберём время и расскажем, как доехать.</p><div class="ask" data-form="Форма"></div></div>
+  </div>
+</div></section>
+</main>
+<!-- Перед запуском добавить: телефон в шапку, адрес с картой, реквизиты, рабочие ссылки на согласие и политику -->
+<footer><svg class="sea" viewBox="0 0 1600 120" preserveAspectRatio="none" aria-hidden="true"><path fill="#0b3547" d="M-40 46q30 -22 60 0t60 0q30 -22 60 0t60 0q30 -22 60 0t60 0q30 -22 60 0t60 0q30 -22 60 0t60 0q30 -22 60 0t60 0q30 -22 60 0t60 0q30 -22 60 0t60 0q30 -22 60 0t60 0q30 -22 60 0t60 0q30 -22 60 0t60 0q30 -22 60 0t60 0q30 -22 60 0t60 0q30 -22 60 0t60 0q30 -22 60 0t60 0V140H-40Z"/><path fill="#0d4356" d="M-40 66q30 -22 60 0t60 0q30 -22 60 0t60 0q30 -22 60 0t60 0q30 -22 60 0t60 0q30 -22 60 0t60 0q30 -22 60 0t60 0q30 -22 60 0t60 0q30 -22 60 0t60 0q30 -22 60 0t60 0q30 -22 60 0t60 0q30 -22 60 0t60 0q30 -22 60 0t60 0q30 -22 60 0t60 0q30 -22 60 0t60 0q30 -22 60 0t60 0V140H-40Z"/><path fill="#0f5063" d="M-40 90q30 -22 60 0t60 0q30 -22 60 0t60 0q30 -22 60 0t60 0q30 -22 60 0t60 0q30 -22 60 0t60 0q30 -22 60 0t60 0q30 -22 60 0t60 0q30 -22 60 0t60 0q30 -22 60 0t60 0q30 -22 60 0t60 0q30 -22 60 0t60 0q30 -22 60 0t60 0q30 -22 60 0t60 0q30 -22 60 0t60 0q30 -22 60 0t60 0V140H-40Z"/></svg><div><span>Пейнтбол на танках, Владивосток</span><a id="law" href="#law">Обработка персональных данных</a></div></footer>
+<div class="bar" id="bar"><a class="btn " href="#form" data-cta>Забронировать · 7 900 ₽</a></div>
+<dialog id="lb" aria-label="Фото"><img alt=""><div><button class="sq" data-d="-1" aria-label="Назад">‹</button><button class="sq" aria-label="Закрыть">×</button><button class="sq" data-d="1" aria-label="Вперёд">›</button></div></dialog>
+
+<script>
+{
+// Заполнить перед запуском
+// Заявки идут в Google Форму. Сейчас это общая форма «ИИ сериалы», номера с этого сайта помечены LEAD_TAG.
+// Чтобы завести отдельную: «⋮ → Получить ссылку с предзаполненными ответами», взять из неё ID и номер entry
+const GOOGLE_FORM={action:'https://docs.google.com/forms/d/e/1FAIpQLSemEbtMhAyUFigfIh6b7ZCxYf1pY-AO6Mvw31PCOmsBTcFyuA/formResponse',phone:'entry.770813707'};
+const LEAD_TAG='Танки';
+const METRIKA_ID=0;  // номер счётчика. Код самого счётчика тоже нужно вставить
+const PHONE='';      // телефон для сообщения об ошибке отправки
+
+// Отзывы клиентов. В who можно дописать имя и дату, в url – ссылку на отзыв
+const REVIEWS=[
+ {
+  "title": "Необычное свидание",
+  "who": "Пара",
+  "text": "Искали, куда сходить вдвоём на выходных, чтобы не очередной ресторан или кино. В итоге полтора часа обсуждали, кто кого лучше раскрасил. Управлять оказалось проще, чем думали, хотя первые пару минут немного путались в рычагах. Очень необычный опыт, обязательно повторим!",
+  "url": ""
+ },
+ {
+  "title": "Новый опыт",
+  "who": "Девушка, которая сомневалась",
+  "text": "Честно, сначала думала, что ничего не получится. Казалось, что управлять танком сложно, да и в пейнтбол никогда не играла. Но инструктор показал, что к чему, и буквально через несколько минут я уже гонялась за мужем. В итоге именно я оказалась метким стрелком :)",
+  "url": ""
+ },
+ {
+  "title": "Активный отдых",
+  "who": "Компания друзей",
+  "text": "Приехали компанией из шести человек. Сначала думали, что будет просто покататься, но в итоге устроили настоящее сражение. Постоянно придумывали тактику, пытались зайти друг другу в тыл. Самое смешное – после игры ещё минут двадцать спорили, кто на самом деле победил.",
+  "url": ""
+ },
+ {
+  "title": "Совместный отдых",
+  "who": "Семья",
+  "text": "Приезжали с мужем и сыном. Хотелось найти что-то интересное, чтобы понравилось всем, а не только детям. В итоге каждый получил свой танк и смог попробовать себя за управлением. Инструктор всё понятно объяснил, поэтому разобрались быстро. Отличная идея для семейного выходного!",
+  "url": ""
+ },
+ {
+  "title": "Необычный опыт",
+  "who": "Любитель техники",
+  "text": "Давно хотел попробовать что-то подобное. Больше всего понравилось именно управление: гусеницы, повороты на месте, башня, стрельба. Это совсем не похоже на картинг. Техника небольшая, но ощущения очень необычные. Для тех, кто любит всякие машины и механизмы, однозначно рекомендую.",
+  "url": ""
+ }
+];
+
+const goal=(n,p)=>{if(METRIKA_ID&&window.ym)ym(METRIKA_ID,'reachGoal',n,p)};
+const el=(t,p={},...c)=>{const e=Object.assign(document.createElement(t),p);e.append(...c);return e};
+
+const list=REVIEWS;
+document.getElementById('rev').hidden=!list.length;
+document.getElementById('quotes').append(...list.map(r=>{
+  const c=el('figcaption');
+  c.append(r.url?el('a',{href:r.url,textContent:r.who,target:'_blank',rel:'noopener'}):r.who);
+  return el('figure',{},el('div',{},el('h3',{textContent:r.title}),el('blockquote',{textContent:r.text})),c);
+}));
+
+document.querySelectorAll('[data-form]').forEach((box,i)=>{
+  const place=box.dataset.form;
+  box.innerHTML=`<form novalidate><div class="row"><input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="+7 900 000-00-00" aria-label="Номер телефона" aria-describedby="e${i}"><button class="go">Перезвоните мне</button></div><p class="err" id="e${i}" role="alert"></p><p class="law">Нажимая кнопку, вы соглашаетесь на <a href="#law">обработку персональных данных</a></p></form>`;
+  const f=box.firstChild,tel=f.phone,btn=f.querySelector('button'),err=f.querySelector('.err');
+  tel.addEventListener('input',()=>{err.textContent='';tel.removeAttribute('aria-invalid')});
+  tel.addEventListener('focus',()=>goal('form_start',{place}),{once:true});
+  f.addEventListener('submit',async e=>{
+    e.preventDefault();
+    const d=tel.value.replace(/\D/g,'');
+    if(!/^([78]\d{10}|9\d{9})$/.test(d)){err.textContent='Проверьте номер: нужно 10 цифр после +7';tel.setAttribute('aria-invalid','true');tel.focus();return}
+    const utm=[...new URLSearchParams(location.search)].filter(([k])=>k.startsWith('utm_')).map(([k,v])=>k.slice(4)+'='+v).join(', ').slice(0,200);
+    btn.disabled=true;
+    try{
+      // no-cors: Google не даёт прочитать ответ, поэтому видна только ошибка сети
+      await fetch(GOOGLE_FORM.action,{method:'POST',mode:'no-cors',body:new URLSearchParams({[GOOGLE_FORM.phone]:['+7'+d.slice(-10),LEAD_TAG,utm].filter(Boolean).join(' | ')}),signal:AbortSignal.timeout(15000)});
+    }catch{err.textContent='Не отправилось. Попробуйте ещё раз'+(PHONE?` или позвоните: ${PHONE}`:'');return}
+    finally{btn.disabled=false}
+    goal('lead',{place});
+    const t=el('p',{className:'thanks',tabIndex:-1,textContent:'Номер записали. Перезвоним и договоримся о времени.'});
+    box.replaceChildren(t);t.focus({preventScroll:true});
+  });
+});
+
+// Галерея
+const ph=[...document.querySelectorAll('.ph img')],dlg=document.getElementById('lb'),big=dlg.querySelector('img');let cur=0;
+const show=i=>{cur=(i+ph.length)%ph.length;big.src=ph[cur].src;big.alt=ph[cur].alt};
+ph.forEach((x,i)=>x.parentElement.addEventListener('click',()=>{show(i);dlg.showModal()}));
+dlg.addEventListener('click',e=>{const d=e.target.dataset?.d;d?show(cur+ +d):e.target!==big&&dlg.close()});
+dlg.addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1)});
+// Карусель отзывов
+document.querySelectorAll('[data-s]').forEach(b=>b.addEventListener('click',()=>{const q=document.getElementById('quotes');q.scrollBy({left:b.dataset.s*(q.firstElementChild?.offsetWidth+16||300),behavior:'smooth'})}));
+
+// На телефоне кнопка внизу видна между первым экраном и формой
+document.querySelectorAll('[data-cta]').forEach(a=>a.addEventListener('click',()=>goal('cta_click',{place:a.closest('section,header,div[id]')?.id||'page'})));
+new IntersectionObserver((e,o)=>{if(e.some(x=>x.isIntersecting)){goal('see_how');o.disconnect()}}).observe(document.getElementById('how'));
+const seen=new Set(),io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?seen.add(e.target):seen.delete(e.target));document.getElementById('bar').classList.toggle('on',!seen.size)});
+[document.getElementById('top'),document.getElementById('call')].forEach(x=>io.observe(x));
+}
+</script>
+</body>
+</html>
