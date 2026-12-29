@@ -107,8 +107,21 @@ footer>div{background:#0f5063;padding:20px var(--pad) 30px;display:flex;flex-wra
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.snow,.sea path{animation:none}.bar,.ph img{transition:none}}
 </style>
+<!-- Yandex.Metrika counter -->
+<script>
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=116228646', 'ym');
+
+    ym(116228646, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<!-- /Yandex.Metrika counter -->
 </head>
 <body>
+<noscript><div><img src="https://mc.yandex.ru/watch/116228646" style="position:absolute; left:-9999px;" alt=""></div></noscript>
 <svg hidden><symbol id="i-tank" viewBox="0 0 24 24"><path d="M3 15h18l-2 4H5zM6 15v-3h11l2 3M9 12V9h5v3M14 10h7"/></symbol><symbol id="i-duo" viewBox="0 0 24 24"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M2 20c0-4 3-6 6-6s6 2 6 6M15 14c4-.5 7 1.5 7 5"/></symbol><symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 2v20M3.3 7l17.4 10M20.7 7L3.3 17M9 3.5l3 2.5 3-2.5M9 20.5l3-2.5 3 2.5"/></symbol><symbol id="i-helm" viewBox="0 0 24 24"><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="1.5"/><path d="M12 2v8.5M12 13.5V22M2 12h8.5M13.5 12H22M5 5l6 6M13 13l6 6M19 5l-6 6M11 13l-6 6"/></symbol><symbol id="i-anchor" viewBox="0 0 24 24"><circle cx="12" cy="4.5" r="2.5"/><path d="M12 7v14M7.5 10.5h9M4 14c0 4 3.5 7 8 7s8-3 8-7M2.5 16L4 13.5 6.5 15M21.5 16L20 13.5 17.5 15"/></symbol><symbol id="i-buoy" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M5.6 5.6l3.6 3.6M14.8 14.8l3.6 3.6M18.4 5.6l-3.6 3.6M9.2 14.8l-3.6 3.6"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 2a12 12 0 0 0 5.5 5.5L16 13l5 2v4c0 1-1 2-2 2C10 21 3 14 3 5c0-1 1-2 2-2z"/></symbol><symbol id="i-light" viewBox="0 0 24 24"><path d="M9 21l1-12h4l1 12zM9 9h6V6H9zM10 6l2-3 2 3M3 5l4 1.5M3 10l4-1.5M21 5l-4 1.5M21 10l-4-1.5M7 21h10"/></symbol><symbol id="i-rise" viewBox="0 0 24 24"><path d="M12 3v18M12 3l-3 3M12 3l3 3M12 21l-3-3M12 21l3-3M4 3h4M4 21h4"/></symbol><symbol id="i-weight" viewBox="0 0 24 24"><path d="M5 9h14l2 12H3zM9 9a3 3 0 1 1 6 0"/></symbol><symbol id="i-mask" viewBox="0 0 24 24"><path d="M4 8c5-3 11-3 16 0v5c0 4-4 8-8 8s-8-4-8-8zM6 10h12v3l-4 1-2-1-2 1-4-1z"/></symbol></svg>
 <header id="head"><div>
   <a class="logo" href="#top"><svg class="i" aria-hidden="true"><use href="#i-anchor"/></svg><span>Пейнтбол на танках<small>Владивосток</small></span></a>
@@ -211,7 +224,7 @@ footer>div{background:#0f5063;padding:20px var(--pad) 30px;display:flex;flex-wra
 // Чтобы завести отдельную: «⋮ → Получить ссылку с предзаполненными ответами», взять из неё ID и номер entry
 const GOOGLE_FORM={action:'https://docs.google.com/forms/d/e/1FAIpQLSemEbtMhAyUFigfIh6b7ZCxYf1pY-AO6Mvw31PCOmsBTcFyuA/formResponse',phone:'entry.770813707'};
 const LEAD_TAG='Танки';
-const METRIKA_ID=0;  // номер счётчика. Код самого счётчика тоже нужно вставить
+const METRIKA_ID=116228646;  // номер счётчика, код стоит в <head>. Цель на заявку: lead
 const PHONE='';      // телефон для сообщения об ошибке отправки
 
 // Отзывы клиентов. В who можно дописать имя и дату, в url – ссылку на отзыв
@@ -261,7 +274,7 @@ document.getElementById('quotes').append(...list.map(r=>{
 
 document.querySelectorAll('[data-form]').forEach((box,i)=>{
   const place=box.dataset.form;
-  box.innerHTML=`<form novalidate><div class="row"><input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="+7 900 000-00-00" aria-label="Номер телефона" aria-describedby="e${i}"><button class="go">Перезвоните мне</button></div><p class="err" id="e${i}" role="alert"></p><p class="law">Нажимая кнопку, вы соглашаетесь на <a href="#law">обработку персональных данных</a></p></form>`;
+  box.innerHTML=`<form novalidate><div class="row"><input type="tel" class="ym-disable-keys" name="phone" autocomplete="tel" inputmode="tel" placeholder="+7 900 000-00-00" aria-label="Номер телефона" aria-describedby="e${i}"><button class="go">Перезвоните мне</button></div><p class="err" id="e${i}" role="alert"></p><p class="law">Нажимая кнопку, вы соглашаетесь на <a href="#law">обработку персональных данных</a></p></form>`;
   const f=box.firstChild,tel=f.phone,btn=f.querySelector('button'),err=f.querySelector('.err');
   tel.addEventListener('input',()=>{err.textContent='';tel.removeAttribute('aria-invalid')});
   tel.addEventListener('focus',()=>goal('form_start',{place}),{once:true});
